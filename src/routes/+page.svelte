@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { AFTER, BEFORE, BRYAN, CONDITION, EVENTS, FACTS, HISTORY, HISTORY_PHOTO, PROGRESS, SHOW_PROGRESS, THEATER } from '#lib/content';
+	import { AFTER, BEFORE, BRYAN, CONDITION, EVENTS, FACTS, HISTORY, HISTORY_PHOTO, MADDIE, PROGRESS, SHOW_PROGRESS, THEATER } from '#lib/content';
 	import Header from '#lib/components/Header.svelte';
 	import Lights from '#lib/components/Lights.svelte';
 	import Reveal from '#lib/components/Reveal.svelte';
@@ -235,7 +235,7 @@
 		</div>
 		<div class="relative z-10">
 			<SectionHead kicker="Coming Attractions" title="The Grand Reopening">
-				Renderings of what the theater could become. Drag the slider to pull back the curtain.
+				Renderings of what the theater could become. Drag the slider to pull back the curtain. Our restoration is built on real local craftsmanship, historic preservation, and real live artistry. While the physical work is underway, this is a digital concept rendering so you can picture where we're headed.
 			</SectionHead>
 			<div class="mx-auto grid max-w-6xl gap-10 lg:grid-cols-2">
 				{#each AFTER as a}
@@ -246,7 +246,6 @@
 							label={a.label}
 							beforePos={a.beforePos}
 							afterPos={a.afterPos}
-							beforeShift={a.beforeShift}
 						/>
 					</Reveal>
 				{/each}
@@ -254,39 +253,84 @@
 		</div>
 	</section>
 
-	<!-- BRYAN -->
-	<section id="bryan" class="scroll-mt-16 px-5 py-20 md:py-28">
-		<div class="mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-[420px_1fr]">
-			<Reveal className="mx-auto w-full max-w-sm lg:max-w-none">
-				<div class="relative">
-					<div class="absolute -inset-3 border-2 border-gold/60"></div>
-					<SlotImage src={BRYAN.photo} alt="Bryan standing in front of speakers" label="Bryan" className="relative aspect-[4/5] w-full" />
-				</div>
-			</Reveal>
-			<Reveal delay={120}>
+	<!-- STARRING -->
+	<section id="starring" class="scroll-mt-16 px-5 py-20 md:py-28">
+		<div class="mx-auto max-w-6xl">
+			<div class="text-center">
 				<p class="font-ticket mb-3 text-sm uppercase tracking-[0.35em] text-gold">Starring</p>
-				<h2 class="font-display marquee-glow text-5xl text-gold-soft md:text-7xl">Bryan Parnell</h2>
-				<p class="font-display mt-2 text-2xl italic text-cream">Engineer. Musician. Restorer of vintage sound.</p>
-				<p class="mt-6 max-w-xl text-lg font-light leading-relaxed text-cream/80">
-					Bryan is a senior electrical engineer from Hanover, Pennsylvania, with passions for music, community,
-					history and technology. He founded Retro Sound Works, where he restores and rebuilds vintage guitar
-					amplifiers, Hammond tonewheel organs and effects units. A theater’s wiring, sound and lights are the
-					kind of work he does best.
+				<h2 class="font-display marquee-glow text-5xl text-gold-soft md:text-7xl">Maddie and Bryan Parnell</h2>
+			</div>
+			<div class="mt-14 grid items-start gap-10 lg:grid-cols-3">
+				<Reveal delay={120} className="mx-auto w-full max-w-sm lg:order-2">
+					<div class="relative">
+						<div class="absolute -inset-3 border-2 border-gold/60"></div>
+						<SlotImage src={BRYAN.photo} alt="Maddie and Bryan standing together outdoors" label="Maddie and Bryan" className="relative aspect-square w-full" />
+					</div>
+				</Reveal>
+				<Reveal className="lg:order-1">
+					<p class="font-display text-2xl italic text-cream">Designer – Cake Decorator – Travel Enthusiast</p>
+					<ul class="font-ticket mt-6 space-y-2 text-cream/80">
+						<li>★ Founder, Mad Sweets (since 2017)</li>
+						<li>★ Based in Hampstead, MD</li>
+						<li>★ Sculpted cakes, sugar cookies, pastries</li>
+						<li>★ Culinary trained – food-service management - catering & retail facilities</li>
+						<li>★ Johnson & Wales Alum – Charlotte</li>
+					</ul>
+					<div class="mt-6 flex justify-end">
+						<a
+							href={MADDIE.instagram}
+							target="_blank"
+							rel="noreferrer"
+							aria-label="Connect on Instagram (Mad Sweets)"
+							class="font-display inline-block border-2 border-gold px-3 py-1.5 text-xs text-gold-soft transition hover:bg-gold hover:text-ink"
+						>
+							Connect on Instagram
+						</a>
+					</div>
+				</Reveal>
+				<Reveal delay={240} className="lg:order-3">
+					<p class="font-display text-2xl italic text-cream">Engineer – Musician – History Enthusiast</p>
+					<ul class="font-ticket mt-6 space-y-2 text-cream/80">
+						<li>★ Founder, Retro Sound Works (2012)</li>
+						<li>★ Former Broadcast Engineer, iHeartMedia</li>
+						<li>★ VP – Susquehanna Valley Theatre Organ Society</li>
+						<li>★ Glen Rock Historic Preservation Society</li>
+						<li>★ Drexel University Alum</li>
+					</ul>
+					<div class="mt-6 flex flex-wrap gap-2">
+						<a
+							href={BRYAN.instagram}
+							target="_blank"
+							rel="noreferrer"
+							aria-label="Connect on Instagram (Retro Sound Works)"
+							class="font-display inline-block border-2 border-gold px-3 py-1.5 text-xs text-gold-soft transition hover:bg-gold hover:text-ink"
+						>
+							Connect on Instagram
+						</a>
+						<a
+							href={BRYAN.linkedin}
+							target="_blank"
+							rel="noreferrer"
+							class="font-display inline-block border-2 border-gold px-3 py-1.5 text-xs text-gold-soft transition hover:bg-gold hover:text-ink"
+						>
+							Connect on LinkedIn
+						</a>
+					</div>
+				</Reveal>
+			</div>
+			<Reveal>
+				<p class="mx-auto mt-16 max-w-4xl border-t border-gold/20 pt-12 text-lg font-light leading-relaxed text-cream/80">
+					Thank you for checking out our project. Since buying our first home in Hanover, PA 5 years ago, we
+					have enjoyed regular trips to historic theaters throughout the country as part of our involvement
+					with the American Theatre Organ Society, an organization dedicated to the preservation and
+					presentation of the mighty organs that accompanied silent films in the 1910’s and 1920’s. We also
+					regularly go to see live concerts, theatrical productions, and other live entertainment. When we saw
+					that The Glen Theatre needed to be restored, we decided to put everything we have into seeing if we
+					could save it, to give people in southern York County a place for community, entertainment, and joy.
+					This is a serious passion project, and we intend to keep our day jobs so that we can reinvest
+					everything we can into improving the theatre, its programming, and everything we can offer to the
+					community.
 				</p>
-				<ul class="font-ticket mt-6 space-y-2 text-cream/80">
-					<li>★ Founder, Retro Sound Works (since 2015)</li>
-					<li>★ Former broadcast engineer, iHeartMedia</li>
-					<li>★ High-voltage and power distribution engineering</li>
-					<li>★ B.S. Engineering, Drexel University</li>
-				</ul>
-				<a
-					href={BRYAN.linkedin}
-					target="_blank"
-					rel="noreferrer"
-					class="font-display mt-8 inline-block border-2 border-gold px-6 py-3 text-lg text-gold-soft transition hover:bg-gold hover:text-ink"
-				>
-					Connect on LinkedIn
-				</a>
 			</Reveal>
 		</div>
 	</section>

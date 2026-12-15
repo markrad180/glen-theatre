@@ -5,7 +5,7 @@
 		{ id: 'history', label: 'History' },
 		{ id: 'today', label: 'Today' },
 		{ id: 'vision', label: 'The Vision' },
-		{ id: 'bryan', label: 'Bryan' },
+		{ id: 'starring', label: 'Starring' },
 		{ id: 'progress', label: 'Progress' },
 		{ id: 'give', label: 'Sponsor' }
 	].filter((n) => n.id !== 'progress' || SHOW_PROGRESS);

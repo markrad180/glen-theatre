@@ -78,20 +78,22 @@ export const AFTER: {
   label: string;
   beforePos?: string;
   afterPos?: string;
-  beforeShift?: number;
 }[] = [
   { before: '/images/before-1.webp', after: '/images/after-1.webp', label: 'The facade' },
-  // Alignment knobs for features like the railings: beforeShift moves the before
-  // photo in px (with a compensating zoom); beforePos/afterPos slide the crop
-  // window for images that are cropped by the 4:3 frame.
-  { before: '/images/before-2.webp', after: '/images/after-2.webp', label: 'The auditorium', beforeShift: 30 },
+  // beforePos/afterPos slide the crop window for images that are cropped by the 4:3 frame.
+  { before: '/images/before-2.webp', after: '/images/after-2.webp', label: 'The auditorium' },
   { before: '/images/before-3.webp', after: '/images/after-3.webp', label: 'The lobby' },
   { before: '/images/before-4.webp', after: '/images/after-4.webp', label: 'The basement' }
 ]
 
 export const BRYAN = {
   photo: '/images/bryan.webp',
-  linkedin: 'https://www.linkedin.com/in/bryan-parnell-b47642bb'
+  linkedin: 'https://www.linkedin.com/in/bryan-parnell-b47642bb',
+  instagram: 'https://www.instagram.com/retro_sound_works/'
+}
+
+export const MADDIE = {
+  instagram: 'https://www.instagram.com/madsweetsbakery/'
 }
 
 export const PROGRESS = [

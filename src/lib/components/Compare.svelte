@@ -1,7 +1,7 @@
 <script lang="ts">
 	import SlotImage from './SlotImage.svelte';
 
-	let { before, after, label, beforePos = 'center', afterPos = 'center', beforeShift = 0 } = $props();
+	let { before, after, label, beforePos = 'center', afterPos = 'center' } = $props();
 
 	let pos = $state(50);
 </script>
@@ -18,17 +18,12 @@
 			style="object-position: {afterPos}"
 		/>
 		<div class="absolute inset-0" style:clip-path="inset(0 {100 - pos}% 0 0)">
-			<!-- beforeShift nudges the before photo in px; the 1.25 zoom creates the
-					headroom so no gap opens (photos near 4:3 have no crop to slide via
-					object-position, so a plain translate would leave a strip) -->
 			<SlotImage
 				src={before}
 				alt="{label}: current condition"
 				label="{label}: before"
 				className="h-full w-full"
-				style={beforeShift
-					? `transform: translateY(${beforeShift}px) scale(1.25)`
-					: `object-position: ${beforePos}`}
+				style="object-position: {beforePos}"
 			/>
 			<span class="font-ticket absolute left-3 top-3 bg-ink/80 px-2 py-1 text-xs tracking-widest text-cream">TODAY</span>
 		</div>
