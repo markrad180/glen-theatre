@@ -276,7 +276,7 @@
 						<li>★ Culinary trained – food-service management - catering & retail facilities</li>
 						<li>★ Johnson & Wales Alum – Charlotte</li>
 					</ul>
-					<div class="mt-6 flex justify-end">
+					<div class="mt-6 flex justify-start lg:justify-end">
 						<a
 							href={MADDIE.instagram}
 							target="_blank"
@@ -426,7 +426,7 @@
 	<section id="give" class="velvet scroll-mt-16 px-5 py-20 md:py-28">
 		<SectionHead kicker="Box Office" title="Take Your Seat in History">
 			Every dollar, every hour, and every skill brings the marquee closer to shining again. Choose how you’d like to
-			sponsor.
+			help out.
 		</SectionHead>
 		<Reveal>
 			<Donate />
