@@ -81,8 +81,8 @@ export const AFTER: {
 }[] = [
   { before: '/images/before-1.webp', after: '/images/after-1.webp', label: 'The facade' },
   // beforePos/afterPos slide the crop window for images that are cropped by the 4:3 frame.
-  { before: '/images/before-2.webp', after: '/images/after-2.webp', label: 'The auditorium' },
-  { before: '/images/before-3.webp', after: '/images/after-3.webp', label: 'The lobby' },
+  { before: '/images/before-2.webp', after: '/images/after-2.webp', label: 'The lobby' },
+  { before: '/images/before-3.webp', after: '/images/after-3.webp', label: 'The auditorium' },
   { before: '/images/before-4.webp', after: '/images/after-4.webp', label: 'The basement' }
 ]
 
